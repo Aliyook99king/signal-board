@@ -1,4 +1,4 @@
-# In GitHub create the file  .github/workflows/board.yml  and paste this whole text.
+# In GitHub create the file  .github/workflows/board.yml  and paste this whole text. 
 name: Signal Board
 
 on:
