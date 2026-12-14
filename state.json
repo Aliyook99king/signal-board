@@ -23,8 +23,8 @@
   "news": 0.7
  },
  "stats": {},
- "paused_until": null,
+ "paused_until": "2026-12-15T02:53:05.274252+00:00",
  "last_error_email": null,
- "last_scan": "2026-12-14T05:55:33.022596+00:00",
+ "last_scan": "2026-12-14T23:53:05.274252+00:00",
  "spike_hold": {}
 }
