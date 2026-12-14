@@ -1,0 +1,30 @@
+{
+ "signals": [],
+ "weights": {
+  "ema_cross": 1.0,
+  "trend200": 1.0,
+  "rsi": 0.8,
+  "macd": 0.8,
+  "volume": 1.0,
+  "large_order": 0.6,
+  "divergence": 0.8,
+  "pattern": 0.6,
+  "support_resist": 1.0,
+  "vol_profile": 0.6,
+  "liquidity": 0.4,
+  "mtf": 1.5,
+  "btc_trend": 0.8,
+  "funding": 0.7,
+  "open_interest": 0.7,
+  "orderbook": 0.7,
+  "order_wall": 0.4,
+  "breadth": 0.6,
+  "correlation": 0.5,
+  "news": 0.7
+ },
+ "stats": {},
+ "paused_until": null,
+ "last_error_email": null,
+ "last_scan": "2026-12-14T05:55:33.022596+00:00",
+ "spike_hold": {}
+}
